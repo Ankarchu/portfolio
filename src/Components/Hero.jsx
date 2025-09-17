@@ -1,5 +1,5 @@
 import React from "react";
-
+import Me from "../assets/Me.jpeg";
 const Hero = () => {
   return (
     <div className="relative flex flex-col md:flex-row w-full min-h-screen overflow-hidden lg:flex-row">
@@ -32,7 +32,7 @@ const Hero = () => {
 
         {/* 📱 Mobile-only Image */}
         <img
-          src="/photo.jpeg"
+          src={Me}
           alt="Profile"
           className="block md:hidden w-full mt-8 rounded-xl shadow-xl"
         />
@@ -53,7 +53,7 @@ const Hero = () => {
         "
       >
         <img
-          src="/photo.jpeg"
+          src={Me}
           alt="Profile"
           className="w-full h-auto rounded-xl shadow-2xl"
         />

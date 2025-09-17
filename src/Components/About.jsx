@@ -1,9 +1,11 @@
 import React from "react";
+import Devill from "../assets/Devill.svg"; // path from About.jsx to assets
 
 const About = () => {
   return (
     <section className="bg-[#4338CA] text-[#E0E7FF] min-h-screen flex items-center">
       <div className="container mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-8">
+        
         {/* Left Text Block */}
         <div>
           <h1 className="text-5xl md:text-6xl font-extrabold text-[#A3E635] mb-6">
@@ -23,11 +25,11 @@ const About = () => {
           </p>
         </div>
 
-        {/* Right Illustration Placeholder */}
+        {/* Right Illustration */}
         <div className="flex justify-center items-center">
           <img
-            src="/Ankurill.svg"
-            alt="Ankur illustration"
+            src={Devill}
+            alt="Dev illustration"
             className="w-72 md:w-96"
           />
         </div>

@@ -34,7 +34,7 @@ const ContactForm = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-50 p-6">
+    <div className="min-h-screen flex items-center justify-center bg-gray-300 p-6">
       <form
         onSubmit={handleSubmit}
         className="w-full max-w-xl bg-white shadow-md rounded-xl p-8 space-y-6"
